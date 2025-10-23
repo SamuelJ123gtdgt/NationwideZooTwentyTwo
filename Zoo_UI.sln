@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36603.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zoo_UI", "Zoo_UI\Zoo_UI.csproj", "{18CD3263-3ED8-4ACD-A339-FD1C733EE229}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zoom_Class_Library", "Zoom_Class_Library\Zoom_Class_Library.csproj", "{0D9B4031-9A01-4A1A-BE70-1BEACEA35B9C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{18CD3263-3ED8-4ACD-A339-FD1C733EE229}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{18CD3263-3ED8-4ACD-A339-FD1C733EE229}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{18CD3263-3ED8-4ACD-A339-FD1C733EE229}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D9B4031-9A01-4A1A-BE70-1BEACEA35B9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D9B4031-9A01-4A1A-BE70-1BEACEA35B9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D9B4031-9A01-4A1A-BE70-1BEACEA35B9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D9B4031-9A01-4A1A-BE70-1BEACEA35B9C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
